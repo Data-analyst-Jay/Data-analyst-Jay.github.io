@@ -66,7 +66,7 @@ const AboutMe: React.FC = () => {
                   </div>
                   <h5 className="text-lg font-semibold text-portfolio-light mb-2">Emerging AI Technologies</h5>
                   <p className="text-portfolio-muted">
-                    Keen interest AI and its use in various fields. Self learned prompt engineering, use of AI for productivity, Agentic AI, building AI agent using Google ADK as well as no code agent building platforms like Nagent.
+                    Keen interest AI and its use in various fields. Self learned prompt engineering, use of AI for productivity, Agentic AI, building AI agent using Langchain & LangSmith as well as no code agent building platforms.
                   </p>
                 </CardContent>
               </Card>
